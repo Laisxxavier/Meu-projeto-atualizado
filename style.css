@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-image: url(asseps/capa-fundo.webp);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#container {
+    min-width: 100vw;
+    min-height: 90vh;
+    border-radius: 8px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: row;
+    padding: 18px;
+
+}
+
+#left-container {
+    margin: 4px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+#right-container {
+    display: none;
+    flex: 1;
+    background-image: url('./asseps/capa-81mAps60h-L._AC_UF894\,1000_QL80_.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 16px;
+}
+
+#header-container {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+#header-title {
+    font-size: 20px;
+}
+
+#subtitle-page {
+    margin-bottom: 4rem;
+}
+
+#welcome-text {
+    margin-bottom: 1rem;
+
+}
+
+main {
+    width: 60%;
+}
+
+#btn-signin {
+    margin-top: 1rem;
+    height: 50px;
+    width: 120px;
+    border-radius: 8px;
+    border: solid 1px #8f8f8f;
+    background-color: rgb(247 132 38);
+    font-weight: 600;
+}
+
+#subtitle-paragraph {
+    color: #8f8f8f;
+    text-decoration: none;
+}
+
+#Get-started-now {
+    background-color: rgb(247 132 38);
+    padding: 12px;
+    border-radius: 8px;
+    border: solid 1px;
+    text-decoration: none;
+    display: block;
+    /* Faz com que os links se comportem como blocos, ocupando toda a largura */
+    margin-bottom: 10px;
+    /* Adiciona espaçamento entre os links */
+}
+
+#Buy-products-in-store {
+    background-color: rgb(247 132 38);
+    padding: 12px;
+    border-radius: 8px;
+    border: solid 1px;
+    text-decoration: none;
+    display: flex;
+}
+
+@media(min-width:600px) {
+    #right-container {
+        display: block
+    }
+}

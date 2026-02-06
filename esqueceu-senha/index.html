@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="shortcut icon" href="../asseps/logo.webp" type="/.logo">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de reset</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="container" :>
+        <div id="left-container">
+            <header id="header-container">
+                <img src="../asseps/logo.webp" alt="Logo" width="70" height="70">
+                <h1 id="header-title">Reset password</h1>
+            </header>
+
+            <main>
+                <div id="subtitle-page">
+                    <h2 id="welcome-text">Holla, <br>forgot password!</h2>
+                    <p>No problem, let's redefine!</p>
+                </div>
+
+                <form onsubmit="alert ('Enviado')">
+
+                    <div class="input-container">
+                        <label>E-mail:</label>
+                        <input class="input-text" type="e-mail" placeholder="Enter your e-mail" required>
+                    </div>
+                    <a id="forgot-password"> We will send you a confirmation code.</a>
+                    <button id="btn-signin" type="submit">To send</button>
+
+                </form>
+            </main>
+
+            <footer>
+                <p id="subtitle-paragraph">
+                    Don't have an account? <a href="../cadastro/index.html"> Sign Up </a>
+                </p>
+            </footer>
+        </div>
+
+        <div id="right-container"></div>
+
+    </div>
+
+</body>
+
+</html>

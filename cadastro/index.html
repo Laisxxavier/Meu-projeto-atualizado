@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="shortcut icon" href="../asseps/logo.webp" type="/.logo">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="container">
+        <div id="left-container">
+            <header id="header-container">
+                <img src="../asseps/logo.webp" alt="Logo" width="70" height="70">
+                <h1 id="header-title">Registration page</h1>
+            </header>
+
+            <main>
+                <div id="subtitle-page">
+                    <h2 id="welcome-text">Hello, <br> I'm registering you.</h2>
+                </div>
+
+                <div class="input-container">
+                    <label for="nome"> Nome completo: </label>
+                    <input class="text" name="Nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="input-container">
+                    <label for="nome"> CPF: </label>
+                    <input type="text" name="CPF" placeholder="Digite seu cpf" required>
+                </div>
+
+                <div class="input-container">
+                    <label for="nome"> E-mail: </label>
+                    <input type="email" name="E-mail" placeholder="Digite seu e-mail" required>
+                </div>
+
+                <div class="input-container">
+                    <label for="nome"> Sexo: </label>
+                    <select id="sexo" name="sexo" required>
+                        <option value="">Selecione seu sexo</option>
+                        <option value="masculino">Masculino</option>
+                        <option value="feminino">Feminino</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+
+                <div class="input-container">
+                    <label for="nome"> Endereço: </label>
+                    <input type="text" name="Endereço" placeholder="Digite seu endereço" required>
+                </div>
+
+                <div class="input-container">
+                    <label for="nome"> Senha: </label>
+                    <input type="password" name="Senha" placeholder="Digite sua senha" required>
+                </div>
+
+                <div class="input-container">
+                    <label for="nome"> Confirmação de senha: </label>
+                    <input type="password" name="Confirmação" placeholder="Confirme sua senha" required>
+                </div>
+
+                <a id="register" href="../login/index.html">Registrar</a>
+
+            </main>
+
+        </div>
+
+        <div id="right-container"></div>
+    </div>
+
+</body>
+
+</html>
